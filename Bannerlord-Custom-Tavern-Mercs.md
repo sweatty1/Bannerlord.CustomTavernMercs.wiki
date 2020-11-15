@@ -1,9 +1,9 @@
 # Custom Merc Pool
 On first loads of the mod a folder should be created at 
 ```text
-C:\Users\*currentUser\Documents\Mount and Blade II Bannerlord\Configs\ModSettings\MinorClanTroopRecruitment\CustomOptions
+C:\Users\*currentUser\Documents\Mount and Blade II Bannerlord\Configs\ModSettings\CustomTavernMercs
 ```
-Inside of this CustomOptions folder are 4 json files that can be customized, deleted or used as an example.\
+Inside of this CustomTavernMercs folder are 4 json files that can be customized, deleted or used as an example.\
 Any additional json files added to this folder will appear as a selectable option in the options menu's dropdown.\
 Addition or removal of json files from this folder will possibly affect the currently selected option, so do verify you have the option you would like selected next time you launch the game.\
 These custom files are json format. Here is an example of a input with all possible properties:
